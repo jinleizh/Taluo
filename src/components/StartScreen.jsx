@@ -1,4 +1,5 @@
 import { getTranslation } from '../translations';
+import AdUnit from './AdUnit';
 
 function StartScreen({ onBegin, onViewHistory, language }) {
   const t = (key) => getTranslation(language, key);
@@ -15,6 +16,7 @@ function StartScreen({ onBegin, onViewHistory, language }) {
           {t('historyViewButton')}
         </button>
       </div>
+      <AdUnit adSlot="auto" />
     </div>
   );
 }

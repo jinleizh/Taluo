@@ -9,6 +9,7 @@ import { getTranslation } from '../translations';
 import Card from './Card';
 import { saveReading, findCachedReading, clearHistory } from '../utils/readingHistory';
 import ConfirmDialog from './ConfirmDialog';
+import AdUnit from './AdUnit';
 
 function Report({ question, drawnCards, onNewReading, language, isFromCache = false }) {
   const t = (key) => getTranslation(language, key);
@@ -114,6 +115,8 @@ function Report({ question, drawnCards, onNewReading, language, isFromCache = fa
           );
         })}
       </div>
+
+      <AdUnit adSlot="auto" />
 
       {/* Overall Analysis */}
       <div className="report-section">
